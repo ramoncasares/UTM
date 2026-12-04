@@ -31,7 +31,7 @@ the theorem of Turing completeness.
 \endabstract
 
 \beginnote
-This is \DOI{10.6084/m9.figshare.32261133}.v4,
+This is \DOI{10.6084/m9.figshare.32261133}.\mod[v5<v4],
 version {\tt\version}.\\
 \copyright\ 2026 Ramón Casares; licensed as {\tt cc-by}.\\
 Any comments on it to
@@ -242,22 +242,25 @@ As the number of states and the number of symbols are both finite,
 the table is finite.
 
 \dest
-The processor state, the tape content and the scanned square
+The processor state, the tape content\new/,\wen/ and the scanned square
 define the \define|situation||current state,
  tape content and scanned square| of the Turing machine.
 A \define|computation||from the initial situation,
  follow instructions till {\em halt}, if ever|
-starts from a well-defined situation and is executed in a loop
-with four stages ---read, transition, write, and move---
+starts from a well-defined \new/initial\wen/ situation and
+is executed in a loop with
+ four stages ---read, transition, write, and move---
 that is exited whenever the transition is a halting one,
 and then we say that the Turing machine has halted.
-We will assume without loss of generality that
-in the initial situation the state is the
-\define|initial state||state when starting a computation|
-and the scanned square is any one such that
+\del/We will assume without loss of generality that\led/
+\mod[In<in] the \define|initial situation||\new/well-defined
+ situation to start a computation\wen/|\new/,\wen/ the state is the
+\define|initial state||state when starting a computation|\new/,\wen/
+and the scanned square is \del/any one such that
 all squares to its left are {\em blank},
-preferably the leftmost non-{\em blank} square.
-From that initial situation, the Turing machine
+preferably \led/the leftmost non-{\em blank} square\new/, if any,
+or otherwise any square\wen/.
+From \mod[the<that] initial situation, the Turing machine
 follows the instructions given in the table
 until the instruction to do is {\em halt},
 thus ending the computation, or else it goes forever.
